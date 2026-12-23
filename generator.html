@@ -1478,7 +1478,9 @@ function showWeatherInfo(
         );
 
     weatherStatus.textContent =
-        `Current weather found for ${location}: ${temperature}°C and ${description}.`;
+    weatherData.weatherUnavailable
+        ? "Live weather is unavailable. This packing list uses general weather guidance."
+        : `Current weather found for ${location}: ${temperature}°C and ${description}.`;
 }
 
 
